@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Streamlit config
+.streamlit/*
+!.streamlit/config.toml
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/database/
+data/extracted/
+data/processed/
+data/tables/
+data/temp_pdf/
+models/*.joblib
+models/predictor_metadata.json
+__MACOSX/
